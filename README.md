@@ -83,7 +83,7 @@ If you need to share the link with judges remotely:
 ---
 
 ## 👥 Credits
-Developed with ❤️ for **India Innovates 2026**.
+Developed with ❤️ for **ExxonMobil 2026**.
 
 ---
 
