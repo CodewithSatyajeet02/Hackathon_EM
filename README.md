@@ -1,6 +1,6 @@
 # 📡 AirSight AI: Global PM2.5 Forecasting Platform
 
-> **Winner Prospect @ India Innovates 2026**  
+>  ExxonMobil innovation hackathon 2026**  
 > *Harnessing XGBoost and Monthly Satellite Snapshots to Predict Global Air Quality.*
 
 ![Version](https://img.shields.io/badge/Version-1.0.0-blue)
